@@ -12,11 +12,30 @@ Visit [BallBnB](https://api-airbnb-project.herokuapp.com/) to book/plan your nex
 ***
 
 # Wiki Links
-<li><a>BackEnd Routes</a></li>
-<li><a>Database Schema</a></li>
-<li><a>Feature List</a></li>
-<li><a>FrontEnd Routes</a></li>
 
-# Built With
+[API DOCUMENTATION](https://github.com/williamkimngo/API-Project-Airbnb/wiki/API-DOCUMENTATION)
 
+Documentation of the API routes used to make requests to the database.
+
+[DATABASE SCHEMA](https://github.com/williamkimngo/API-Project-Airbnb/wiki/DATABASE-SCHEMA)
+
+Attached is the image of the SQLite3 database schema
+
+[FEATURE LIST](https://github.com/williamkimngo/API-Project-Airbnb/wiki/FEATURE-LIST)
+
+Details of specific feature functionality of the application
+
+[REDUX STORE SHAPE](https://github.com/williamkimngo/API-Project-Airbnb/wiki/REDUX-STORE-SHAPE)
+
+Psuedo code of the specific features that will be applied and demonstrates the state of the Redux Store.
+
+## Built With
+
+JAVASCRIPT
+HTML5
+CSS
+NODE.JS
+EXPRESS.JS
+REACT
+REDUX
 
