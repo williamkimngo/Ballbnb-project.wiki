@@ -20,7 +20,7 @@ store = {
                       previewImage
               },
          },
-         singleSpot: {
+         specificSpot: {
                   id,
                   ownerId,
                   address,
